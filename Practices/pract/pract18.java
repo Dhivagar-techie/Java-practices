@@ -15,8 +15,6 @@ public class pract18 {
                 flag=false;
             }
 
-
-
         }
 
         if(flag){

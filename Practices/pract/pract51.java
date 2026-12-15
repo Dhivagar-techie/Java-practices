@@ -1,4 +1,5 @@
 //Print a square of stars.
+
 public class pract51 {
     public static void main(String[] args) {
         System.out.println("square");
